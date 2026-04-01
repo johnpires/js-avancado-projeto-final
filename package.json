@@ -1,0 +1,18 @@
+{
+  "name": "mini-redux",
+  "version": "1.0.0",
+  "description": "State Manager similar to Redux built with modern JavaScript patterns",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "test:coverage": "npm test -- --coverage --coverageThreshold='{\"global\":{\"lines\":85}}'",
+    "test:watch": "npm test -- --watch"
+  },
+  "keywords": ["redux", "state-management", "javascript", "patterns"],
+  "author": "DestinoDev",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
